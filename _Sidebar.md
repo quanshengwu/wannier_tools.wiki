@@ -1,4 +1,4 @@
-[logo](https://www.dropbox.com/s/sjcp6n7jct0lk33/wannier_tools_logo.png?dl=0)
+![logo](https://lh3.googleusercontent.com/-qt6Nn-WIsLk/VxdmBrdDxSI/AAAAAAAAAPE/Ij_CYJ4h0eUWybg6vEVFRRpRUJHNMZ_hwCCo/s512-Ic42/wannier_tools_logo.png)
 - [[home]]
 - [[Algorithm]]
 - [[Materials]]
