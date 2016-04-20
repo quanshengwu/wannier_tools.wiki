@@ -1,4 +1,4 @@
-1. Calculation of surface Green's function
+## Calculation of surface Green's function
 
 The algorithm for calculating surface Green's function is include in [M P Lopez Sancho, 1985](http://iopscience.iop.org/article/10.1088/0305-4608/15/4/009/meta). 
 
@@ -14,4 +14,8 @@ The surface Green's functions for top and bottom surface are obtained by
 
 ![ss](http://mathurl.com/zaarnhk.png)
 
-2. Calculation of Wannier charge center or Wilson loop
+## Calculation of Wannier charge center or Wilson loop
+
+## Berry curvature and Berry phase
+
+## Landau level or Hofstadter butterfly
