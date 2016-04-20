@@ -8,7 +8,7 @@
 
 (c) add the wannier_tools/bin path to your PATH by "export PATH=yourdirecory/wannier_tools/bin:$PATH"
 
-**Functions**
+**Features**
 - Bulk band structure and density of state(DOS)
 - Band structure of 2D slab system for any surface termination
 - Band structure of 1D wire/ribbon system for any surface terminations
