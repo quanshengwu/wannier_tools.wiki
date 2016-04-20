@@ -1,1 +1,1 @@
-The algorithm for calculating surface Green's function is include in **Ref[1]**(http://iopscience.iop.org/article/10.1088/0305-4608/15/4/009/meta), 
+The algorithm for calculating surface Green's function is include in [Ref[1]](http://iopscience.iop.org/article/10.1088/0305-4608/15/4/009/meta), 
