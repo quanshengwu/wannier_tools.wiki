@@ -7,3 +7,15 @@
 (b) cd wannier_tools/soc directory, Edit Makefile,  Change the blas library " libs= " to your mkl library, you can use your own blas and lapack library.  Then type make.  The executive binary is copied to  directory wannier_tools/bin
 
 (c) add the wannier_tools/bin path to your PATH by "export PATH=yourdirecory/wannier_tools/bin:$PATH"
+
+**Functions**
+- Bulk band structure 
+- Band structure of 2D slab system for any surface termination
+- Band structure of 1D wire/ribbon system for any surface terminations
+- Surface spectrum A(k,w) for 2D semi-infinite slabs with any surface termination
+- surface spectrum A(k1, k2, w=E0) for 2D semi-infinite slabs at fixed Fermi energy
+- Spin texture for 2D semi-infinite slabs
+- Wannier charge center or Wilson loop at any k plane in 3D Brillouin Zone
+- Berry curvature in any k plane in 3D Brillouin Zone 
+- Berry phase in any k path in 3D Brillouin Zone
+- Landau level or Hofstadter butterfly spectrum
