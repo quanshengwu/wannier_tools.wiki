@@ -9,7 +9,7 @@
 (c) add the wannier_tools/bin path to your PATH by "export PATH=yourdirecory/wannier_tools/bin:$PATH"
 
 **Functions**
-- Bulk band structure 
+- Bulk band structure and density of state(DOS)
 - Band structure of 2D slab system for any surface termination
 - Band structure of 1D wire/ribbon system for any surface terminations
 - Surface spectrum A(k,w) for 2D semi-infinite slabs with any surface termination
@@ -19,3 +19,5 @@
 - Berry curvature in any k plane in 3D Brillouin Zone 
 - Berry phase in any k path in 3D Brillouin Zone
 - Landau level or Hofstadter butterfly spectrum
+- Check the Weyl point by calculating band gap in any k plane in 3D Brillouin Zone
+- Calculate mirror Chern number for any mirror invariant plane
