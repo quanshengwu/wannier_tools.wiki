@@ -5,7 +5,9 @@ With the starting
 ![start](http://mathurl.com/zaenanr.png)
 
 The iteration looks like this
+
 ![iteration](http://mathurl.com/gtwdnvd.png)
 
 The surface Green's functions for top and bottom surface are obtained by
+
 ![ss](http://mathurl.com/zaarnhk.png)
