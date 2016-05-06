@@ -3,7 +3,9 @@
 - [[Home]]
 - [[Algorithm]]
 - [[Tutorials]]
-- Examples
+
+#  Examples
+
 ## [[Bi2Se3]]
 ## [[WTe2]]
 ## [[IrF4]]
