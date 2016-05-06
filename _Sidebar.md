@@ -5,7 +5,7 @@
 # [[Tutorials]]
 
 #  Examples
-## [[Bi2Se3]]
-## [[WTe2]]
-## [[IrF4]]
+- [[Bi2Se3]]
+- [[WTe2]]
+- [[IrF4]]
 
