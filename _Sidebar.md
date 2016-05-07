@@ -1,4 +1,4 @@
-![logo](https://lh3.googleusercontent.com/-qt6Nn-WIsLk/VxdmBrdDxSI/AAAAAAAAAPE/Ij_CYJ4h0eUWybg6vEVFRRpRUJHNMZ_hwCCo/s512-Ic42/wannier_tools_logo.png)
+![logo](https://lh3.googleusercontent.com/-CxLBelyiFEY/Vy49KaoKVCI/AAAAAAAAAQc/h2hrmMkvV3o65un4ePp4jmxJyjP1Tkc-wCCo/s674/wannier_tools-logo.jpg)
 
 ## [[Home]]
 ## [[Algorithm]]
@@ -8,4 +8,3 @@
 * [[Bi2Se3]]
 * [[WTe2]]
 * [[IrF4]]
-
