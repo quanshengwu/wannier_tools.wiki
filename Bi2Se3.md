@@ -5,7 +5,7 @@ Here we don't list the standard procedure to construct Wannier functions with Wa
 
 In this example, we choose VASP to do the first principle calculation and construct Wannier functions. We only list the key input files. 
 
-### POSCAR
+#### POSCAR
 ```
 Bi2Se3
 1.0
@@ -22,7 +22,7 @@ Direct
  0.7940    0.7940    0.8820
 ```
 
-### INCAR
+#### INCAR
 ```
 SYSTEM = Bi2Se3
 EDIFF = 1E-8
@@ -42,7 +42,7 @@ LWANNIER90 = .TRUE.
 LWRITE_MMN_AMN = .TRUE.
 ```
 
-### wannier90.win
+#### wannier90.win
 ```
 num_wann = 30
 num_bands = 60
@@ -65,7 +65,7 @@ spinors = .true.
 ## Run wann_tools
 When we get wannier90_hr.dat, then we can run wann_tools with the input.dat
 
-### input.dat
+#### input.dat
 ```
 wannier90_hr.dat ! input file
 output           ! output file's filename
