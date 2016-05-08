@@ -125,10 +125,23 @@ G 0.0 0.0 M 0.5 0.5
 ### Results
 * **Bulk band structure**
 
+set 
+```
+T                ! BulkBand_calc
+```
 ![](https://lh3.googleusercontent.com/-SsTgXPAXhrQ/Vy84JZ9rGPI/AAAAAAAAAQ4/t5MNVDKPmBYy9imrsn4iD4jML_bK3vLXQCCo/s640/Bi2Se3-bulkek.png)
 * **Surface state spectrum A(k, E)**
 
+set 
+``` 
+T                ! SlabSS_calc 
+```
+You can increase the number of k points and number of energies to get high resolution pictures. 
 ![](https://lh3.googleusercontent.com/-kvHxtSVLG34/Vy84K5xqzkI/AAAAAAAAARA/TuAme3SkenMwsjpgXsgH19K0GTOGMNPxACCo/s576/Bi2Se3-surfdos_l.png)
 * **Surface state spectrum A(k, E=E0)**
 
+set 
+```
+T                ! SlabArc_calc
+```
 ![] (https://lh3.googleusercontent.com/-t4Fri2y7GQ4/Vy84J2FRSmI/AAAAAAAAAQ8/grWKwK_Dhbc-ngonyK-SWWd1JqUwbCYkgCCo/s576/Bi2Se3-arc_l.png)
