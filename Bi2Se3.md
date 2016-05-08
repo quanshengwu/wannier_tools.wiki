@@ -75,7 +75,7 @@ F                ! WireBand_calc
 T                ! SlabSS_calc
 T                ! SlabArc_calc
 F                ! SlabSpintexture_calc
-F                ! wanniercenter_calc
+T                ! wanniercenter_calc
 F                ! berry
 100              ! Nk
 500              ! omega number
@@ -116,11 +116,13 @@ G 0.00000 0.00000 0.0000 L 0.50000 0.00000 0.0000  ! k point path
 0 0 1
 2        ! numker of k line for 2D case
 K 0.33 0.67 G 0.0 0.0  ! k path for 2D case
-G 0.0 0.0 M 0.5 0.5
-0.0 -0.1 0.0 0.1  ! define 2d k space plane for arc plots
--0.1 0.0 0.1 0.0
-0.0 0.0 0.00  1.0  0.0 0.00  ! define 3d k space plane for gap plots
-0.0 0.0 0.00  0.0  0.50 0.00
+G 0.00 0.00 M 0.5 0.5
+-0.1 -0.1      ! Original point for 2D k plane
+ 0.2  0.0      ! The first vector to define 2D k plane
+ 0.0  0.2      ! The second vector to define 2D k plane  for arc plots
+0.00 0.00 0.00   ! Original point for 3D k plane
+0.00 1.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.00 0.50 ! The second vector to define 3d k space plane
 ```
 ### Results
 * **Bulk band structure**
@@ -145,3 +147,68 @@ set
 T                ! SlabArc_calc
 ```
 ![] (https://lh3.googleusercontent.com/-t4Fri2y7GQ4/Vy84J2FRSmI/AAAAAAAAAQ8/grWKwK_Dhbc-ngonyK-SWWd1JqUwbCYkgCCo/s576/Bi2Se3-arc_l.png)
+
+* **Wannier charge center (WCC) at six k planes**
+
+please set this block to fix the plane you want to calculate the WCC
+```
+T                ! wanniercenter_calc
+```
+```
+0.00 0.00 0.00   ! Original point for 3D k plane
+0.00 1.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.00 0.50 ! The second vector to define 3d k space plane
+```
+
+**k3= 0.0**
+```
+0.00 0.00 0.00   ! Original point for 3D k plane
+1.00 0.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.50 0.00 ! The second vector to define 3d k space plane
+```
+![](https://lh3.googleusercontent.com/-VpuMcA_oRMY/Vy-vItloH3I/AAAAAAAAASI/KmpXFViP_iYRKDmzIKUSni7Z03DIgzT3ACCo/s576/Bi2Se3-wcc-k3-0.png)
+
+
+**k3= 0.5**
+```
+0.00 0.00 0.50   ! Original point for 3D k plane
+1.00 0.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.50 0.00 ! The second vector to define 3d k space plane
+```
+![](https://lh3.googleusercontent.com/-ZEHO7jcLLpo/Vy-vIIp4TuI/AAAAAAAAASI/8hCKQ_c1FvwtpZqsQTIlnqohFXlmSIFrwCCo/s576/Bi2Se3-wcc-k3-0.5.png)
+
+**k2= 0.0**
+
+```
+0.00 0.00 0.00   ! Original point for 3D k plane
+1.00 0.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.00 0.50 ! The second vector to define 3d k space plane
+```
+![](https://lh3.googleusercontent.com/-VRwciuY6TAQ/Vy-vH5zxJEI/AAAAAAAAASI/bx2ujPjQCP4JLHAPs9lNflw3k0xLnv47QCCo/s576/Bi2Se3-wcc-k2-0.png)
+
+**k2= 0.5**
+
+```
+0.00 0.50 0.00   ! Original point for 3D k plane
+1.00 0.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.00 0.50 ! The second vector to define 3d k space plane
+```
+![](https://lh3.googleusercontent.com/-SMmEqN0-MtA/Vy-vHRfbPhI/AAAAAAAAASI/QexXqQUWKj86CHPtke-bmrcMynjaicZTACCo/s576/Bi2Se3-wcc-k2-0.5.png)
+
+**k1= 0.0**
+
+```
+0.00 0.00 0.00   ! Original point for 3D k plane
+0.00 1.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.00 0.50 ! The second vector to define 3d k space plane
+```
+![](https://lh3.googleusercontent.com/-bR9qaIVziyI/Vy-vHS4TlWI/AAAAAAAAASI/KhNAEcv1CSUg_8UHtGZroGEM9azqtnUhACCo/s576/Bi2Se3-wcc-k1-0.png)
+
+**k1= 0.5**
+
+```
+0.50 0.00 0.00   ! Original point for 3D k plane
+0.00 1.00 0.00 ! The first vector to define 3d k space plane
+0.00 0.00 0.50 ! The second vector to define 3d k space plane
+```
+![](https://lh3.googleusercontent.com/-9ZiPPSWi1yI/Vy-vHcXnAtI/AAAAAAAAASI/18vWBv05Ag0QPfh7lPqVL_Qk8qjPtFcYQCCo/s576/Bi2Se3-wcc-k1-0.5.png)
