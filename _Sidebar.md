@@ -1,4 +1,4 @@
-![logo](https://lh3.googleusercontent.com/-CxLBelyiFEY/Vy49KaoKVCI/AAAAAAAAAQc/h2hrmMkvV3o65un4ePp4jmxJyjP1Tkc-wCCo/s674/wannier_tools-logo.jpg)
+![logo](https://lh3.googleusercontent.com/-RenvFNz4eJ4/Vy-j7cDUC_I/AAAAAAAAARc/Z-ffh_7vXJUPEbUutx5diQz-eh-aijx0QCCo/s526/wannier_tools-logo-new.jpg)
 
 ## [[Home]]
 ## [[Algorithm]]
