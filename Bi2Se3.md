@@ -150,6 +150,8 @@ T                ! SlabArc_calc
 
 * **Wannier charge center (WCC) at six k planes**
 
+For Bi2Se3, it is a strong topological insulator. So the topological index should be 1,(000), which means the z2 number for k=0 plane should be 1, and for k=0.5 plane should be 0. 
+
 please set this block to fix the plane you want to calculate the WCC
 ```
 T                ! wanniercenter_calc
