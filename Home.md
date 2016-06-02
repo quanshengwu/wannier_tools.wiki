@@ -4,7 +4,7 @@
 
 (a) Check out the repository by " git clone https://github.com/quanshengwu/wannier_tools.git" or download the zip file.
 
-(b) cd wannier_tools/soc directory, Edit Makefile,  Change the blas library " libs= " to your mkl library, you can use your own blas and lapack library.  Then type make.  The executive binary is copied to  directory wannier_tools/bin
+(b) cd wannier_tools/soc directory, Edit Makefile,  Change the blas library " libs= " to your mkl library, you can use your own blas and lapack library.  Then type make.  The executive binary is copied to  directory wannier_tools/bin. Comment: Now, I have only tested it with mpif90 compiled by ifort and icc. 
 
 (c) add the wannier_tools/bin path to your PATH by "export PATH=yourdirecory/wannier_tools/bin:$PATH"
 
