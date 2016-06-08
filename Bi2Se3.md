@@ -63,8 +63,20 @@ spinors = .true.
 ```
 
 ## Run wann_tools
-When we get wannier90_hr.dat, then we can run wann_tools with the input.dat
+When we get wannier90_hr.dat and input.dat, put them into the same folder, then
 
+run in single processor
+```
+wann_tools >log &
+```
+run in multi-core system
+```
+mpiexec -np 4 wann_tools >log &
+```
+or
+```
+mpirun -np 4 wann_tools >log &
+```
 #### input.dat
 ```
 &TB_FILE
