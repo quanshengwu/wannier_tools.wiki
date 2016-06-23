@@ -6,7 +6,7 @@
 
 ##  Examples
 * **[[Bi2Se3]] TI**
-* **[[WTe2]] Weyl**
+* **[[WTe2]] Type II Weyl**
 * **[[IrF4]] Nodal Chain**
 * **[[ZrTe]] Triple point**
 * **[[ZrSiO]]**
