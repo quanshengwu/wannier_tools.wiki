@@ -1,5 +1,43 @@
 ##IrF4 class nodal chain metals ([arXiv:1604.03112](http://arxiv.org/abs/1604.03112))
 
+The full input file for Wannier_tools is shown in the end of this page.
+
+### Crystal structure of IrF4
+![](https://lh3.googleusercontent.com/-qB43j01ZR0M/V2v1cLfIhSI/AAAAAAAAAVQ/isKaP3PihTkL1XysNUenJGRAV66OB_-LQCCo/s640/IrF4-crystal.jpeg)
+
+The primitive cell lattice vectors are
+R1=(0.000000   4.739600   2.889150)
+R2=(4.882000   0.000000   2.889150)
+R3=(4.882000   4.739600   0.000000)
+
+So if we want to calculate the (100) surface. The new primitive cell should set like this
+```
+SURFACE        ! See Userguide for details
+1  1 -1  
+0  1 -1
+0  1  0
+```
+
+
+### Band structure of IrF4 (Non-magnetic case)
+![](https://lh3.googleusercontent.com/-2XH6LDcnVqM/V2vy0u6FezI/AAAAAAAAAU8/wXzQjEI6O-QQ8hS9__070XeWF9JADqqPQCCo/s576/bulkek-IrF4.png)
+
+### Nodal chain structure
+![](https://lh3.googleusercontent.com/-B4iz4nw9oqU/V2vy0b2RzMI/AAAAAAAAAU8/KXlEtaoY4NA-znTmSOXei53HfmNKViwxACCo/s576/GapCube-IrF4.png)
+
+### Nodal line in kx-kz plane
+![](https://lh3.googleusercontent.com/-M-Ibd61gxbM/V2vy0RAtIWI/AAAAAAAAAU8/mjbTUCp3uGsiCZqSWuSRp2fBT1Ickni8gCCo/s576/GapPlane-kx-kz-IrF4.png)
+
+### Nodal line in ky-kz plane
+![](https://lh3.googleusercontent.com/-Gpu41EHdgQE/V2vy0b_5RjI/AAAAAAAAAU8/-6jPFRhhmA8Yos3sPN2CpVzPKPHiV1SJgCCo/s576/GapPlane-ky-kz-IrF4.png)
+
+### (100) surface spectrum
+![](https://lh3.googleusercontent.com/-nBH8rqVhado/V2vy07xFveI/AAAAAAAAAVA/BomQKQcgdSAggxMEsm5RLJxWqFTpdbjugCCo/s576/surfdos_l-IrF4.png)
+
+### (100) surface spectrum 
+![](https://lh3.googleusercontent.com/-wRSr0x9SjBI/V2vy0mt5WhI/AAAAAAAAAU8/GfYhOVF5zS0uQcgQXPhWq4eGoeverWcIACCo/s576/arc_l-IrF4.png)
+
+
 The input file for Wannier_tools:
 ```
 &TB_FILE
@@ -98,4 +136,3 @@ KCUBE_BULK
  1.00  0.00  1.00   ! The second vector to define 3d k space plane
  1.00  1.00  0.00   ! The third vector to define 3d k cube
 ```
-
