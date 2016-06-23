@@ -5,9 +5,9 @@
 ## [[Tutorials]]
 
 ##  Examples
-* **[[Bi2Se3 TI]]**
-* **[[WTe2 Weyl]]**
-* **[[IrF4 Nodal Chain]]**
-* **[[ZrTe Triple point]]**
+* **[[Bi2Se3]] TI**
+* **[[WTe2]] Weyl**
+* **[[IrF4]] Nodal Chain**
+* **[[ZrTe]] Triple point**
 * **[[ZrSiO]]**
 
